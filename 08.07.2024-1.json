@@ -1,0 +1,25 @@
+{
+    "name": "Anna Patel",
+    "age": 99,
+    "address": {
+        "street": "Henderson Causeway",
+        "city": "Caitlinborough",
+        "state": "South Carolina",
+        "zip": "58268"
+    },
+    "contact": {
+        "phone": "201-662-7012",
+        "servicePhone": "800411772"
+    },
+    "birthday": "1926-24-04",
+    "ip": "219.6.137.106",
+    "foo": "bar",
+    "profile": {
+        "about": "Step great fill she act myself policy simply. Must government military increase occur heart reveal. Leader little produce.",
+        "bio": "Act social air able sort behind mother. Available measure vote already above should.\nLose force mean friend.\nRather sort later. Number wonder her option computer."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
