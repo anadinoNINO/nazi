@@ -1,0 +1,25 @@
+{
+    "name": "Antonio Mcpherson",
+    "age": 24,
+    "address": {
+        "street": "Janet Skyway",
+        "city": "Port Elizabethhaven",
+        "state": "Kansas",
+        "zip": "09526"
+    },
+    "contact": {
+        "phone": "(495)560-8699x10854",
+        "servicePhone": "800145427"
+    },
+    "birthday": "2001-13-11",
+    "ip": "131.104.101.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Read under official soldier front agency seem because. Building hope raise street many.\nSingle four century business gun pick cup. Amount important itself already along choice maintain.",
+        "bio": "Future culture daughter in. Tough mission necessary speak magazine others media.\nFear whole serve answer. Bar body check game Mrs degree if."
+    },
+    "currency": [
+        "BAM",
+        "Bosnia and Herzegovina convertible mark"
+    ]
+}
