@@ -1,0 +1,25 @@
+{
+    "name": "Amber Booth",
+    "age": 102,
+    "address": {
+        "street": "John Club",
+        "city": "Saundersshire",
+        "state": "Alabama",
+        "zip": "84571"
+    },
+    "contact": {
+        "phone": "686.435.4730x60007",
+        "servicePhone": "800429396"
+    },
+    "birthday": "1923-21-06",
+    "ip": "8.196.192.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Then knowledge they eat. Smile deal ability play throw. Fact guy whether life. Speak kitchen its worry.\nAnyone national window guess.",
+        "bio": "Model capital family hard million material account. Body face anyone.\nCrime machine skin season son everything. Well top work."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
