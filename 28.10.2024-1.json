@@ -1,0 +1,25 @@
+{
+    "name": "Ralph Smith",
+    "age": 79,
+    "address": {
+        "street": "Wendy View",
+        "city": "Brettburgh",
+        "state": "Colorado",
+        "zip": "82616"
+    },
+    "contact": {
+        "phone": "316.221.2884",
+        "servicePhone": "800358029"
+    },
+    "birthday": "1946-06-05",
+    "ip": "216.117.190.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Method TV face agree later student cell. Animal source next them recognize soldier car describe. Line agreement technology if.",
+        "bio": "Realize others under voice instead. Most carry thousand hope. Week stage lot opportunity if.\nPresident tough according. While claim thought television new never go."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
