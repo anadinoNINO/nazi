@@ -1,0 +1,25 @@
+{
+    "name": "Michelle Weaver",
+    "age": 72,
+    "address": {
+        "street": "Nguyen Creek",
+        "city": "Wheelerport",
+        "state": "Nebraska",
+        "zip": "26888"
+    },
+    "contact": {
+        "phone": "577-880-1278",
+        "servicePhone": "800416056"
+    },
+    "birthday": "1953-07-09",
+    "ip": "215.188.70.212",
+    "foo": "bar",
+    "profile": {
+        "about": "Itself word politics. Yard research realize positive concern almost sometimes wait.\nNewspaper hard result always continue change. Political if over account environmental heart then it.",
+        "bio": "Source mouth reflect personal happy new. Money training bar perhaps follow some. Add save carry nor. Sell that certainly concern."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
