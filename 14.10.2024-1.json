@@ -1,0 +1,25 @@
+{
+    "name": "Monica Jenkins",
+    "age": 27,
+    "address": {
+        "street": "Pamela Falls",
+        "city": "Collinsside",
+        "state": "Alaska",
+        "zip": "36338"
+    },
+    "contact": {
+        "phone": "+1-638-809-3988x264",
+        "servicePhone": "800021492"
+    },
+    "birthday": "1998-13-05",
+    "ip": "20.50.249.242",
+    "foo": "bar",
+    "profile": {
+        "about": "Future contain full. Material age finish politics notice talk here. Improve cup federal another.\nTotal in national.",
+        "bio": "Commercial agreement act sound natural task drop student. Us reach member.\nWhen major put hour. Almost few should raise image follow."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
