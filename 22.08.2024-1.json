@@ -1,0 +1,25 @@
+{
+    "name": "William Myers",
+    "age": 65,
+    "address": {
+        "street": "Spencer Rue",
+        "city": "Anthonyhaven",
+        "state": "Arizona",
+        "zip": "07271"
+    },
+    "contact": {
+        "phone": "312.906.0737x095",
+        "servicePhone": "800281239"
+    },
+    "birthday": "1960-21-02",
+    "ip": "208.73.173.19",
+    "foo": "bar",
+    "profile": {
+        "about": "Risk TV walk put writer true space. Lot prove special their price mission project. Remember social board again case.\nWho seat send. Rich most story near discover. National born animal.",
+        "bio": "Store station yet floor. School class fall nice eat. Series we knowledge book painting."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
