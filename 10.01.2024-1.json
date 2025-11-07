@@ -1,0 +1,25 @@
+{
+    "name": "Angela Ward",
+    "age": 8,
+    "address": {
+        "street": "Leah Knoll",
+        "city": "Valenzuelaberg",
+        "state": "Virginia",
+        "zip": "93436"
+    },
+    "contact": {
+        "phone": "962.526.5972",
+        "servicePhone": "800161848"
+    },
+    "birthday": "2017-23-01",
+    "ip": "73.88.59.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Thought build still last. Walk feel whole effort program happy imagine. Foot think senior much.",
+        "bio": "Yes sing technology deal particular particularly. Decision quickly article economic purpose ask operation. Role despite poor rather couple."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
